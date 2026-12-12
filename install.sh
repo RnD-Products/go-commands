@@ -36,4 +36,4 @@ if [ -n "$OWNER" ]; then
   printf '%s\n' "$OWNER" > "$CONF/owner"
   echo "go pr will create new repos under: $OWNER  (saved in $CONF/owner)"
 fi
-echo "Done. Restart Claude Code, then say: go pr  |  go update  |  goapp update"
+echo "Done. Restart Claude Code, then say: go pr  |  go update  |  goapp update  |  go resume"

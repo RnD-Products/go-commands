@@ -7,6 +7,7 @@ Shortcut commands for Claude Code. Install once per device; they work in any pro
 | `go pr` | Save the current project to GitHub as a pull request (if the repo is not found on GitHub, it creates a new private repo and pushes to `main`; PRs start from the next change) |
 | `go update` | Update the current project from GitHub (old copy goes to the Trash on macOS, or to `~/go-update-backups/` elsewhere) |
 | `goapp update` | Check first; update only if the project is behind GitHub |
+| `go resume` | After switching Claude account (usage limit hit): read where the last session stopped, check git and open PRs, and say the next step. Reads only |
 
 The "project" is the folder you open Claude Code in, and the GitHub repo is that folder's own `origin`. No setup per project.
 
